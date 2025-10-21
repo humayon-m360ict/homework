@@ -1,0 +1,27 @@
+name: homework
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.jpg
+    - assets/images/rocket.jpeg
+    - assets/icons/google.png
+    - assets/icons/apple.png
